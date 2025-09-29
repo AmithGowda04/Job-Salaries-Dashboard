@@ -40,9 +40,17 @@ This Tableau dashboard provides a structured analysis of job salaries, enabling 
 ## Insights from the Dashboard
 
 1. **Employment Type:** Full-time jobs dominate (96.87%), with freelance and part-time contributing <3%.
+<img width="412" height="587" alt="image" src="https://github.com/user-attachments/assets/6264efb3-6563-40f6-9c39-d2dd438d6352" />
+
 2. **Experience Level:** Senior-level roles make up 46% of the workforce, earning the highest salaries; experts are rare but highly paid.
+<img width="649" height="592" alt="image" src="https://github.com/user-attachments/assets/9d7c22a2-2b8c-493d-886e-aa2ddc8d4eae" />
+
 3. **Company Size:** Medium firms employ the majority (53.71%), followed by large (32.62%) and small (13.67%).
+<img width="583" height="576" alt="image" src="https://github.com/user-attachments/assets/4c69f607-7825-4b22-a8bb-d28196e6c77a" />
+
 4. **Geography:** The US leads in employee residence count and salary levels, followed by the UK, Canada, Germany, and India.
+<img width="1681" height="779" alt="image" src="https://github.com/user-attachments/assets/b00cc83a-f304-434f-85b1-6ea8688b7c2d" />
+
 5. **Job Roles:** High-paying positions include Applied Data Scientist, Data Architect, and AI Scientist; Data Analyst salaries vary widely by experience.
 
 ## Key Takeaways
