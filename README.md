@@ -1,5 +1,8 @@
 # Job Salaries Dashboard
 
+<img width="2624" height="1499" alt="Dashboard 1 (3)" src="https://github.com/user-attachments/assets/44a04ecd-6595-4e12-9641-4e334f7eb17d" />
+
+
 ## Link to Dashboard
 
 [View on Tableau Public](https://public.tableau.com/app/profile/amith.gowda.s/viz/Jobsalaries_17591711863010/Dashboard1?publish=yes)
