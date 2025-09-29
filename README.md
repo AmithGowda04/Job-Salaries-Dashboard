@@ -11,6 +11,7 @@
 ## Problem Statement
 
 With the global demand for tech and data professionals increasing, salaries vary widely based on **location, experience, employment type, company size, and job role**. There is a need for a clear, interactive tool to analyze compensation patterns and help professionals, recruiters, and companies make informed decisions.
+Data set taken from kaggle
 
 ## Overview
 
